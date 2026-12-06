@@ -1,0 +1,16 @@
+$ python3 solution.py
+NODE 0 received: ['ISSUE C-001']
+NODE 1 received: ['ISSUE C-001']
+NODE 2 received: ['ISSUE C-001']
+NODE 3 received: ['ISSUE C-001']
+PASS: four actual local network sockets received and deduplicated the message.
+CAUTION: hashes are integrity checks, not sender authentication or consensus.
+
+$ python3 solution.py --tamper
+NODE 1: rejected changed payload
+NODE 0 received: ['ISSUE C-001']
+NODE 1 received: ['ISSUE C-001']
+NODE 2 received: ['ISSUE C-001']
+NODE 3 received: ['ISSUE C-001']
+PASS: four actual local network sockets received and deduplicated the message.
+CAUTION: hashes are integrity checks, not sender authentication or consensus.
